@@ -1,0 +1,3 @@
+- [json-server](https://www.npmjs.com/package/json-server)<br>목업데이터용 json-server
+- [axios](https://github.com/axios/axios)<br>브라우저와 Node.js 환경에서 Promise 기반의 HTTP 요청을 간편하게 처리할 수 있는 JavaScript 라이브러리
+- [부트스트랩](https://getbootstrap.kr/docs/5.3/components/pagination/)
