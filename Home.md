@@ -1,3 +1,4 @@
+- [dayjs](https://www.npmjs.com/package/dayjs)<br> JavaScript의 날짜와 시간 처리를 위한 가벼운 라이브러리
 - [unplugin-vue-components](https://www.npmjs.com/package/unplugin-vue-components)<br>Vue.js 프로젝트에서 자동으로 Vue 컴포넌트들을 import할 수 있게 도와주는 도구.<br>개발자가 매번 import를 명시적으로 선언하지 않아도 되도록 지원하여 개발 효율성 UP
 - [json-server](https://github.com/typicode/json-server/tree/v0.17.4)<br>목업데이터용 json-server
 - [axios](https://github.com/axios/axios)<br>브라우저와 Node.js 환경에서 Promise 기반의 HTTP 요청을 간편하게 처리할 수 있는 JavaScript 라이브러리
